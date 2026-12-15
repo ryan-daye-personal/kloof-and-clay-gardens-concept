@@ -75,17 +75,17 @@ h3 { margin: 3.7rem 0 1rem; font-size: clamp(1.8rem, 2.5vw, 2.4rem); line-height
 
 @media (max-width: 600px) {
   .container { width: min(100% - 2.25rem, 1200px); }
-  .concept-banner { font-size: .57rem; letter-spacing: .14em; padding: .8rem .5rem; }
+  .concept-banner { font-size: .68rem; letter-spacing: .1em; padding: .8rem .5rem; }
   .header-inner { min-height: 92px; gap: 1rem; }
   .wordmark span { font-size: 1.55rem; }
-  .wordmark small { font-size: .56rem; }
+  .wordmark small { font-size: .68rem; }
   nav { gap: 1.2rem; }
   nav a { font-size: .82rem; }
   .hero { min-height: 670px; align-items: flex-end; }
   .hero-image { object-position: 56% center; }
   .hero-shade { background: linear-gradient(0deg, rgba(15,36,29,.97), rgba(15,36,29,.72) 58%, rgba(15,36,29,.25)); }
   .hero-content { padding-block: 6rem 4.5rem; }
-  .eyebrow { font-size: .63rem; line-height: 1.5; margin-bottom: 1.4rem; }
+  .eyebrow { font-size: .72rem; line-height: 1.5; margin-bottom: 1.4rem; }
   h1 { font-size: clamp(2.8rem, 12vw, 4.4rem); }
   .hero-lead { margin: 1.5rem 0 1.7rem; font-size: 1rem; }
   .button { width: 100%; }
