@@ -4,7 +4,7 @@
   --forest-soft: #233d32;
   --ivory: #f4f1e9;
   --sage: #8a9b80;
-  --terracotta: #b66d4d;
+  --terracotta: #9e5739;
   --ink: #1b3028;
   --muted: #58665c;
   --line: #a4b09d;
@@ -44,12 +44,12 @@ h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; l
 h1 { max-width: 790px; margin: 0; font-size: clamp(3.6rem, 6.5vw, 6.25rem); line-height: 1.03; text-wrap: balance; }
 .hero-lead { max-width: 565px; margin: 2.3rem 0 2.1rem; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.65; }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 2rem; min-height: 58px; padding: 0 1.6rem; background: var(--terracotta); color: white; font-weight: 700; text-decoration: none; transition: background .15s ease, transform .15s ease; }
-.button:hover { background: #9e5739; transform: translateY(-2px); }
+.button:hover { background: #7f432b; transform: translateY(-2px); }
 .button span { font-size: 1.2rem; }
 
 .services { padding-block: clamp(5rem, 9vw, 8.5rem); scroll-margin-top: 1rem; }
 .section-intro { max-width: 810px; margin-bottom: 3.6rem; }
-.eyebrow-dark { color: #6b795f; margin-bottom: 1.2rem; }
+.eyebrow-dark { color: var(--muted); margin-bottom: 1.2rem; }
 h2 { margin: 0; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1.08; text-wrap: balance; }
 .section-intro > p:last-child { max-width: 670px; margin: 1.5rem 0 0; color: var(--muted); font-size: 1.06rem; line-height: 1.7; }
 .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem; }
@@ -58,6 +58,7 @@ h2 { margin: 0; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1.08; text
 .service-number { font-size: .8rem; font-weight: 700; }
 h3 { margin: 3.7rem 0 1rem; font-size: clamp(1.8rem, 2.5vw, 2.4rem); line-height: 1.12; }
 .service-card p { margin: 0; max-width: 34ch; line-height: 1.65; color: #33453c; }
+.service-card-accent p { color: var(--ink); }
 
 .site-footer { background: var(--forest); color: var(--ivory); padding-block: 2.5rem; }
 .footer-inner { display: flex; justify-content: space-between; align-items: start; gap: 3rem; }
